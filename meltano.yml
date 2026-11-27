@@ -40,6 +40,9 @@ plugins:
       transformers:
       - name: dbt
         variant: dbt-labs
+  - name: files-context-technology-software
+    variant: matatika
+    pip_url: git+https://github.com/meltano/files-context-technology-software.git@v0.1.1
   utilities:
   - name: matatika
     variant: matatika
